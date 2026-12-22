@@ -1,0 +1,17 @@
+[project]
+name = "spammer"
+version = "0.1.0"
+description = "Configurable key spamer for the WoW window (Windows + macOS)"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pyobjc-framework-cocoa>=13.1; sys_platform == 'darwin'",
+    "pyobjc-framework-quartz>=13.1; sys_platform == 'darwin'",
+]
+
+[project.scripts]
+spammer = "spammer:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
